@@ -1,0 +1,65 @@
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: whitesmoke;
+  
+}
+.red{
+    
+    padding: 60px;
+    border-radius: 13px;
+    background-color: white;
+     height: 45vh;
+    box-shadow: 0 0px 10px gray;
+    
+   
+}
+h2{
+  text-align: center;
+  
+
+  
+}
+.btn{
+  border-radius: 8px;
+}
+
+
+.btn{
+  background-color: blue;
+  color: white;
+  
+  border: none;
+  padding: 5px 20px;   
+    font-size: 12px;  
+    margin: auto;
+    display: block;
+    cursor: pointer; 
+
+}
+.yellow{
+ width: 200px;
+ height: 5vh;
+ border-radius: 5px;
+ border-width: 1px;
+}
+.green{
+ width: 200px;
+ height: 5vh;
+ border-radius: 5px;
+ border-width: 1px;
+ 
+}
+form{
+  margin: 0;
+  padding: 0px;
+}
+p{
+  color: #0d6efd;
+}
+.forgot{
+  cursor: pointer;
+  user-select: none;
+}
